@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Node / frontend
+node_modules/
+.next/
+out/
+.npm/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+coverage/
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary
+*.tmp
+*.swp
